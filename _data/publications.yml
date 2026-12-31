@@ -1,0 +1,79 @@
+- name: CausGround
+  title: "CausGround: Causal Interaction Grounding for Adaptive Embodied Planning"
+  arxiv: "2610.29702"
+  venue: ICLR 2027
+  authors: Yijun Shen, Diqi He, Jinbang Guo, Wanyue Zhang, Jiaming Mi, Huan Yang, Zhongyuan Wang, Zhiwei Yu, Kai Zhang
+  project: https://causground.github.io/
+  code: https://github.com/Intelligent-Interaction/CausGround
+  coverage:
+    - label: X
+      url: https://x.com/bui_thanh64689/status/2113970576008282485
+  figure: causground-method-cropped.png
+  thumbnail: home/causground-reasoning.webp
+  width: 1860
+  height: 900
+  preview: Robot reasoning
+  preview_alt: CausGround reasons backward from placing the bread on a plate to picking it up and opening the microwave. The robot's initial view is shown beside the graph.
+  alt: CausGround extracts action conditions and effects from interactions, then uses a causal graph to plan in a new scene.
+
+- name: ConfigWM
+  title: World Models with Configurable Perception
+  arxiv: "2610.27914"
+  venue: ICLR 2027
+  authors: Yijun Shen*, Delong Chen*, Xianming Hu, Kai Zhang, Pascale Fung
+  project: https://configwm.github.io/
+  code: https://github.com/yijunshens/ConfigWM
+  coverage:
+    - label: X
+      url: https://x.com/bui_thanh64689/status/2113170728153649168
+  figure: configwm-method-cropped.png
+  thumbnail: home/configwm-pipeline.webp
+  width: 1440
+  height: 331
+  alt: ConfigWM training pipeline for a task-conditioned visual encoder and a world model that predicts the next state.
+
+- name: CoTalk
+  title: "Chain-of-Talkers (CoTalk): Fast Human Annotation of Dense Image Captions"
+  arxiv: "2505.22627"
+  venue: EMNLP 2025
+  authors: Yijun Shen*, Delong Chen*, Fan Liu*, Xingyu Wang, Chuanyi Zhang, Liang Yao, Yuhui Zheng
+  code: https://github.com/YiJunShenS/CoTalk
+  figure: CoTalk.jpg
+  thumbnail: CoTalk.jpg
+  width: 985
+  height: 372
+  alt: CoTalk passes an evolving caption between speakers who read the previous description and add missing details aloud.
+
+- name: StateFactory
+  title: Reward Prediction with Factorized World States
+  arxiv: "2603.09400"
+  venue: ICML 2026 · LM4Plan Workshop
+  distinction: Oral
+  authors: Yijun Shen*, Delong Chen*, Xianming Hu, Jiaming Mi, Hongbo Zhao, Kai Zhang, Pascale Fung
+  project: https://statefactory.github.io/
+  code: https://github.com/yijunshens/StateFactory
+  coverage:
+    - label: X
+      url: https://x.com/Delong0_0/status/2031669604695576715
+  figure: statefactory.png
+  thumbnail: home/statefactory-pipeline.webp
+  width: 1440
+  height: 331
+  alt: StateFactory extracts world states and compares object attributes in the current and goal states to predict reward.
+
+- name: A²-JEPA
+  title: "A²-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models"
+  arxiv: "2612.28528"
+  venue: arXiv 2026
+  authors: Jin Li*, Yijun Shen*, Mingxi Huang, Boyao Yang, Jingheng Ma, Zhiwei Yu, Sen Cui, Changshui Zhang
+  project: https://jinnnn.dev/a2-jepa/
+  code: https://github.com/lijin686686/a2-jepa
+  coverage:
+    - label: WeChat
+      source: 智源学者
+      url: https://mp.weixin.qq.com/s/z_ahpQJq2FW2xtWVUpZovA
+  figure: a2jepa-method.png
+  thumbnail: a2jepa-method.png
+  width: 810
+  height: 286
+  alt: Three stages of A²-JEPA showing action excitation, joint training with inverse dynamics, and latent CEM planning.
